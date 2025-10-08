@@ -1,0 +1,17 @@
+h1 {
+    color: brown;
+    text-align: center;
+
+}
+
+.table1 {
+    background-color: rgb(202, 175, 175);
+    font-size: 25px;
+    margin-left: auto;
+    margin-right: auto;
+    /* border-collapse: collapse; → border double line me na aaye. */
+}
+
+th {
+    background-color: antiquewhite
+}
